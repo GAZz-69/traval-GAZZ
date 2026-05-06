@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | TravelQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="webpage.html" class="logo">
+            <img src="assets/logo.png" alt="TravelQuest Logo">
+            TravelQuest
+        </a>
+        <ul class="nav-links">
+            <li><a href="webpage.html#home">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="themes.html">Themes</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <header class="page-hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=2000&auto=format&fit=crop');">
+        <h1>Our Journey</h1>
+        <p>Discover the story behind TravelQuest and our passion for global exploration.</p>
+    </header>
+
+    <section class="section">
+        <div class="grid" style="align-items: center;">
+            <div>
+                <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 20px;">Who We Are</h2>
+                <p>TravelQuest started with a simple idea: to make authentic travel experiences accessible to everyone, everywhere. We believe that travel is not just about visiting new places, but about connecting with people, cultures, and the environment across the globe.</p>
+                <p style="margin-top: 15px;">With a network of explorers and local experts spanning every continent, we are dedicated to showing you the hidden gems of our beautiful planet.</p>
+            </div>
+            <div>
+                <img src="assets/19602.jpg" alt="Our Team" style="width: 100%; border-radius: 20px; box-shadow: 20px 20px 0 var(--primary-light);">
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h4>10+</h4>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+                <h4>500+</h4>
+                <p>Tours Completed</p>
+            </div>
+            <div class="stat-card">
+                <h4>50+</h4>
+                <p>Local Partners</p>
+            </div>
+            <div class="stat-card">
+                <h4>4.9/5</h4>
+                <p>User Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: white;">
+        <div class="section-title">
+            <h2>Our Values</h2>
+            <p>The principles that guide every journey we curate</p>
+        </div>
+        <div class="grid">
+            <div style="text-align: center; padding: 20px;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🌿</div>
+                <h3>Sustainability</h3>
+                <p>We prioritize eco-friendly travel practices and support local conservation efforts.</p>
+            </div>
+            <div style="text-align: center; padding: 20px;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🤝</div>
+                <h3>Authenticity</h3>
+                <p>We provide genuine local experiences that you won't find in any guidebook.</p>
+            </div>
+            <div style="text-align: center; padding: 20px;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🛡️</div>
+                <h3>Safety</h3>
+                <p>Your well-being is our top priority. We ensure safe and comfortable journeys for all.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 style="font-size: 2rem; margin-bottom: 20px;">Ready for your next adventure?</h2>
+            <p>Subscribe to our newsletter for exclusive travel tips and deals.</p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <input type="email" placeholder="Enter your email" style="padding: 12px 20px; border-radius: 30px; border: none; width: 300px;">
+                <button style="padding: 12px 30px; border-radius: 30px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;">Join Now</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="webpage.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="themes.html">Themes</a>
+            <a href="stories.html">Stories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 TravelQuest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                // Keep it scrolled on subpages for better visibility
+                nav.classList.add('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

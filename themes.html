@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Themes | TravelQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="webpage.html" class="logo">
+            <img src="assets/logo.png" alt="TravelQuest Logo">
+            TravelQuest
+        </a>
+        <ul class="nav-links">
+            <li><a href="webpage.html#home">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="themes.html">Themes</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <header class="page-hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=2000&auto=format&fit=crop');">
+        <h1>Travel Themes</h1>
+        <p>Choose the style of journey that matches your passion.</p>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Find Your Vibe</h2>
+            <p>Every traveler is unique. We curate experiences based on what you love most.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1533240332313-0db49b459ad6?q=80&w=1000&auto=format&fit=crop" alt="Adventure">
+                <div class="card-overlay">
+                    <h3>Adventure & Trekking</h3>
+                    <p>Push your limits and explore the wild side of the world.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1000&auto=format&fit=crop" alt="Luxury">
+                <div class="card-overlay">
+                    <h3>Luxury & Wellness</h3>
+                    <p>Indulge in comfort and rejuvenate your mind and body.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1000&auto=format&fit=crop" alt="Culture">
+                <div class="card-overlay">
+                    <h3>Culture & Heritage</h3>
+                    <p>Deep dive into ancient traditions and historical wonders.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" alt="Beach">
+                <div class="card-overlay">
+                    <h3>Beach & Relaxation</h3>
+                    <p>Unwind on pristine shores and turquoise waters.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop" alt="Nature">
+                <div class="card-overlay">
+                    <h3>Nature & Wildlife</h3>
+                    <p>Connect with the natural world and exotic wildlife.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000&auto=format&fit=crop" alt="Culinary">
+                <div class="card-overlay">
+                    <h3>Food & Culinary</h3>
+                    <p>Savor the flavors of the world through authentic cuisine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 style="font-size: 2rem; margin-bottom: 20px;">Ready for your next adventure?</h2>
+            <p>Subscribe to our newsletter for exclusive travel tips and deals.</p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <input type="email" placeholder="Enter your email" style="padding: 12px 20px; border-radius: 30px; border: none; width: 300px;">
+                <button style="padding: 12px 30px; border-radius: 30px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;">Join Now</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="webpage.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="themes.html">Themes</a>
+            <a href="stories.html">Stories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 TravelQuest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.add('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TravelQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="webpage.html" class="logo">
+            <img src="assets/logo.png" alt="TravelQuest Logo">
+            TravelQuest
+        </a>
+        <ul class="nav-links">
+            <li><a href="webpage.html#home">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="themes.html">Themes</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <header class="page-hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1436491865332-7a61a109c0f2?q=80&w=2000&auto=format&fit=crop');">
+        <h1>Get In Touch</h1>
+        <p>We're here to help you plan your perfect adventure, anywhere in the world.</p>
+    </header>
+
+    <section class="section">
+        <div class="contact-container">
+            <div class="contact-form">
+                <h2 style="color: var(--primary); margin-bottom: 10px;">Send us a Message</h2>
+                <p style="margin-bottom: 20px;">Fill out the form below and our team will get back to you within 24 hours.</p>
+                <form>
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="input-group" style="margin-top: 15px;">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="input-group" style="margin-top: 15px;">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Planning a Trip" required>
+                    </div>
+                    <div class="input-group" style="margin-top: 15px;">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell us about your travel plans..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" style="margin-top: 25px;">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h2 style="color: var(--primary); margin-bottom: 10px;">Contact Information</h2>
+                <p style="margin-bottom: 20px;">You can also reach us via the following methods:</p>
+                
+                <div class="info-item">
+                    <div class="icon">📍</div>
+                    <div>
+                        <h3>Global Headquarters</h3>
+                        <p>123 Travel Lane, Suite 500, London, UK</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <h3>Phone Number</h3>
+                        <p>+94 11 234 5678</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">✉️</div>
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>hello@travelquest.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon">⏰</div>
+                    <div>
+                        <h3>Working Hours</h3>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px;">
+                    <h3>Follow Us</h3>
+                    <div style="display: flex; gap: 15px; margin-top: 10px; font-size: 1.5rem;">
+                        <a href="#" style="color: var(--primary); text-decoration: none;">FB</a>
+                        <a href="#" style="color: var(--primary); text-decoration: none;">IG</a>
+                        <a href="#" style="color: var(--primary); text-decoration: none;">TW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 style="font-size: 2rem; margin-bottom: 20px;">Ready for your next adventure?</h2>
+            <p>Subscribe to our newsletter for exclusive travel tips and deals.</p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <input type="email" placeholder="Enter your email" style="padding: 12px 20px; border-radius: 30px; border: none; width: 300px;">
+                <button style="padding: 12px 30px; border-radius: 30px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;">Join Now</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="webpage.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="themes.html">Themes</a>
+            <a href="stories.html">Stories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 TravelQuest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.add('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

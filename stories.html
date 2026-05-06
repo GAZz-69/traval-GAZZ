@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Stories | TravelQuest</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .story-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+
+        .story-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+
+        .story-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.1);
+        }
+
+        .story-img {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .story-content {
+            padding: 30px;
+        }
+
+        .story-content h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .story-meta {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .read-more {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+        }
+
+        .read-more:hover {
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .story-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="webpage.html" class="logo">
+            <img src="assets/logo.png" alt="TravelQuest Logo">
+            TravelQuest
+        </a>
+        <ul class="nav-links">
+            <li><a href="webpage.html#home">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="themes.html">Themes</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <header class="page-hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=2000&auto=format&fit=crop');">
+        <h1>Traveler Stories</h1>
+        <p>Inspiration from the road. Real experiences from our global community.</p>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Latest From The Journal</h2>
+            <p>Read about the adventures, challenges, and moments that define travel.</p>
+        </div>
+        <div class="story-grid">
+            <div class="story-card">
+                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=1000&auto=format&fit=crop" alt="Story 1" class="story-img">
+                <div class="story-content">
+                    <div class="story-meta">
+                        <span>📅 May 15, 2026</span>
+                        <span>👤 Sarah Jenkins</span>
+                    </div>
+                    <h3>Lost in the Streets of Rome</h3>
+                    <p>Why getting lost was the best thing that happened during my Italian summer. A story of gelato, hidden piazzas, and local kindness.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop" alt="Story 2" class="story-img">
+                <div class="story-content">
+                    <div class="story-meta">
+                        <span>📅 April 28, 2026</span>
+                        <span>👤 Marcus Chen</span>
+                    </div>
+                    <h3>Conquering the Himalayas</h3>
+                    <p>My 14-day trek to Everest Base Camp. The physical struggle, the mental clarity, and the breathtaking views from the top of the world.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=1000&auto=format&fit=crop" alt="Story 3" class="story-img">
+                <div class="story-content">
+                    <div class="story-meta">
+                        <span>📅 April 10, 2026</span>
+                        <span>👤 Elena Rodriguez</span>
+                    </div>
+                    <h3>The Colors of Morocco</h3>
+                    <p>Exploring the vibrant souks of Marrakech and the blue streets of Chefchaouen. A sensory journey through the heart of North Africa.</p>
+                    <a href="#" class="read-more">Read Full Story →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h2 style="font-size: 2rem; margin-bottom: 20px;">Ready for your next adventure?</h2>
+            <p>Subscribe to our newsletter for exclusive travel tips and deals.</p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <input type="email" placeholder="Enter your email" style="padding: 12px 20px; border-radius: 30px; border: none; width: 300px;">
+                <button style="padding: 12px 30px; border-radius: 30px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;">Join Now</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="webpage.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="themes.html">Themes</a>
+            <a href="stories.html">Stories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2026 TravelQuest. All rights reserved.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.add('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>
