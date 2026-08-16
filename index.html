@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelQuest | Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <a href="#" class="logo">
+            <img src="assets/logo.png" alt="TravelQuest Logo">
+            TravelQuest
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="themes.html">Themes</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="nav-btn">Login</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Travel The <span>World</span></h1>
+        <p>Explore the Nature & Historical masterpiece of the Mother Earth. adventure starts here.</p>
+    </header>
+
+    <section class="section" id="destinations">
+        <div class="section-title">
+            <h2>Popular Destinations</h2>
+            <p>Discover the most breathtaking spots and adventures</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <img src="assets/the-great-wall.jpg" alt="Great Wall of China">
+                <div class="card-overlay">
+                    <h3>Great Wall of China</h3>
+                    <p>world’s largest building-construction</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/machu pichu.jpg" alt="Machu Picchu">
+                <div class="card-overlay">
+                    <h3>Machu Picchu</h3>
+                    <p>Lost City of Incas</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/christ the redeemer.webp" alt="Christ the Redeemer">
+                <div class="card-overlay">
+                    <h3>Christ the Redeemer</h3>
+                    <p>Iconic Art Deco statue</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/Egypt-Giza-Pyramids-Pyramid-of-Khufu.jpg" alt="Pyramid of Giza">
+                <div class="card-overlay">
+                    <h3>Pyramid of Giza</h3>
+                    <p>visit the Egyptian pyramids</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about" style="background: var(--primary-light);">
+        <div class="grid" style="align-items: center;">
+            <div>
+                <img src="assets/19602.jpg" alt="Travel Quest Experience"
+                    style="width: 100%; border-radius: 20px; box-shadow: 20px 20px 0 var(--primary);">
+            </div>
+            <div style="padding-left: 40px;">
+                <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 20px;">Why TravelQuest?</h2>
+                <p>We provide curated experiences that go beyond the typical tourist paths. Our mission is to show you
+                    the heart and soul of the world through the eyes of locals.</p>
+                <ul style="margin-top: 20px; list-style: none;">
+                    <li style="margin-bottom: 10px;">✨ Hand-picked Destinations</li>
+                    <li style="margin-bottom: 10px;">🚗 Sustainable Travel</li>
+                    <li style="margin-bottom: 10px;">🏠 Authentic Local Stays</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h2 style="font-size: 2rem; margin-bottom: 20px;">Ready for your next adventure?</h2>
+            <p>Subscribe to our newsletter for exclusive travel tips and deals.</p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <input type="email" placeholder="Enter your email"
+                    style="padding: 12px 20px; border-radius: 30px; border: none; width: 300px;">
+                <button
+                    style="padding: 12px 30px; border-radius: 30px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;">Join
+                    Now</button>
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="themes.html">Themes</a>
+            <a href="stories.html">Stories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <p>&copy; 2026 TravelQuest. All rights reserved.</p>
+    </footer>
+    <script src="shared.js"></script>
+    <script>
+        // Simple Reveal Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .section-title').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
